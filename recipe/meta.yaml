@@ -1,4 +1,4 @@
-{% set version = "0.8.7" %}
+{% set version = "0.8.9" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/cartes/cartes-{{ version }}.tar.gz
-  sha256: f25450498ab55d052230367b8d55b2c8b7ae05c134e72d0a65d1be914c402575
+  sha256: 13813d87bafaa784b9bed5cef09711bf9af5f673fc052db8ae10ef8eb2e1f032
 
 build:
   noarch: python
